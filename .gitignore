@@ -1,0 +1,16 @@
+﻿# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDEs & OS files
+.idea/
+.vscode/
+Thumbs.db
+
+# Raw datasets & archives
+data/raw/
+*.zip

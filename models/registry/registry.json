@@ -1,0 +1,430 @@
+{
+  "active_version": "v1.0-INT8",
+  "models": [
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-11-18T20:42:41.681431+00:00",
+      "model_path": "models/registry\\model_v1_int8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 0.719,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        },
+        "arch": "MicroCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.1-INT8",
+      "timestamp": "2026-11-18T20:45:08.881182+00:00",
+      "model_path": "models/registry\\model_v1.1-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.1-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 0.743,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "operator_approved": true
+      },
+      "status": "ROLLED_BACK"
+    },
+    {
+      "version": "v1.2-INT8",
+      "timestamp": "2026-11-18T21:08:58.061045+00:00",
+      "model_path": "models/registry\\model_v1.2-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.2-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.05,
+        "macro_f1": 0.0095,
+        "size_mb": 0.034,
+        "latency_ms": 1.272,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A0",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        }
+      },
+      "status": "REJECTED"
+    },
+    {
+      "version": "v1.3-INT8",
+      "timestamp": "2026-11-18T21:14:45.821953+00:00",
+      "model_path": "models/registry\\model_v1.3-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.3-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0472,
+        "size_mb": 0.034,
+        "latency_ms": 0.772,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "operator_approved": true
+      },
+      "status": "ROLLED_BACK"
+    },
+    {
+      "version": "v1.4-INT8",
+      "timestamp": "2026-11-18T21:16:08.816756+00:00",
+      "model_path": "models/registry\\model_v1.4-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.4-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 1.379,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "operator_approved": true
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-11-18T21:16:46.154048+00:00",
+      "model_path": "models/registry\\model_v1_int8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 0.737,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        },
+        "arch": "MicroCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.6-INT8",
+      "timestamp": "2026-11-18T21:17:23.931320+00:00",
+      "model_path": "models/registry\\model_v1.6-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.6-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 0.741,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A2",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        }
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-11-20T13:43:18.420689+00:00",
+      "model_path": "models/registry\\model_v1_int8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 2.0,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        },
+        "arch": "MicroCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-11-20T14:37:03.607502+00:00",
+      "model_path": "models/registry\\model_v1_int8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 0.649,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        },
+        "arch": "MicroCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.9-INT8",
+      "timestamp": "2026-11-20T14:37:23.631749+00:00",
+      "model_path": "models/registry\\model_v1.9-INT8.onnx",
+      "ref_features_path": "models/registry\\ref_features_v1.9-INT8.npy",
+      "dataset_hash": "c8160ed519660b7b",
+      "metrics": {
+        "accuracy": 0.15,
+        "macro_f1": 0.0261,
+        "size_mb": 0.034,
+        "latency_ms": 2.04,
+        "peak_ram_mb": 146.0
+      },
+      "config": {
+        "automation_level": "A2",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0
+        }
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-05T20:25:06.679158+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 1.05,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-05T20:46:11.116103+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 1.041,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-EuroSAT-INT8",
+      "timestamp": "2026-12-05T21:06:48.515253+00:00",
+      "model_path": "D:\\navmlops\\models\\benchmark\\shufflenet_v2_x0_5_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "be8135513c29d0cd",
+      "metrics": {
+        "accuracy": 0.7183,
+        "macro_f1": 0.6928,
+        "size_mb": 0.482,
+        "latency_ms": 0.671,
+        "peak_ram_mb": 145.1,
+        "quant_acc_drop": 0.19
+      },
+      "config": {
+        "arch": "ShuffleNetV2_x0_5 (torchvision)",
+        "source": "EuroSAT Benchmark"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-05T21:29:39.827007+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 1.037,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-07T06:03:43.919000+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 1.362,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.15-INT8",
+      "timestamp": "2026-12-07T06:06:41.312683+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1.15-INT8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.15-INT8.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2332,
+        "size_mb": 0.062,
+        "latency_ms": 0.954,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "operator_approved": true
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-08T07:11:02.409028+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 2.966,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ARCHIVED"
+    },
+    {
+      "version": "v1.0-INT8",
+      "timestamp": "2026-12-08T09:15:35.300798+00:00",
+      "model_path": "D:\\navmlops\\models\\registry\\model_v1_int8.onnx",
+      "ref_features_path": "D:\\navmlops\\models\\registry\\ref_features_v1.npy",
+      "dataset_hash": "78e485b07b06fe22",
+      "metrics": {
+        "accuracy": 0.2889,
+        "macro_f1": 0.2075,
+        "size_mb": 0.062,
+        "latency_ms": 0.481,
+        "peak_ram_mb": 149.3,
+        "quant_acc_drop": 0.0,
+        "quant_checked": true
+      },
+      "config": {
+        "automation_level": "A1",
+        "budget": {
+          "max_size_mb": 2.0,
+          "max_latency_ms": 15.0,
+          "max_ram_mb": 512.0,
+          "max_quant_drop": 0.02
+        },
+        "arch": "BaseCNN"
+      },
+      "status": "ACTIVE"
+    }
+  ]
+}
